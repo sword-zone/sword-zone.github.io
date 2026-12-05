@@ -5,7 +5,7 @@
 			<name>GEN</name>
 			<longname>Gensokyo ~ Land of Fantasy</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-11-24</releasedate>
+			<releasedate>2026-12-05</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -310,9 +310,8 @@ Ward {2}</text>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>CU07 Dream Fracture</name>
-			<text>Counter target spell. Its controller draws a card.
-Draw a card.</text>
+			<name>CU07 Descent into Dreams</name>
+			<text>Counter up to two other target spells. For each target beyond the first, each player draws a card.</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/17.png" num="48">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1501,21 +1500,23 @@ When Merry and Renko enter and at the beginning of your upkeep, choose one —
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>UU03 Akyuu Hieda</name>
-			<text>Haunt (When this creature dies, exile it haunting target creature.)
-When Akyuu enters, discard a card.
-Gumonji — Whenever you discard one or more cards, if Akyuu is on the battlefield or haunting a creature, if those cards aren&apos;t exiled, you may put one of those cards into your hand. Do this only once on each of your turns.</text>
-			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/84.png" num="70">GEN</set>
+			<name>MU01 Eirin Yagokoro</name>
+			<text>Flying
+Eirin can&apos;t be countered.
+Omoikane&apos;s Device — Eirin gets +1/+0 for each card in your hand.
+You have no maximum hand size.
+Whenever Eirin deals combat damage to a player, draw up to that many cards.</text>
+			<set rarity="mythic" picurl="https://sword-zone.github.io/sets/GEN-files/img/84.png" num="59">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Human Advisor</type>
+				<type>Creature — Elder Moonfolk</type>
 				<maintype>Creature</maintype>
-				<manacost>2U</manacost>
-				<cmc>3</cmc>
+				<manacost>4UU</manacost>
+				<cmc>6</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>0/2</pt>
+				<pt>1/6</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -1703,7 +1704,7 @@ Demarcation — {1}{B}, Sacrifice an artifact or creature: Draw a card.</text>
 			<name>UB07 Shion Yorigami</name>
 			<text>Shion can&apos;t be blocked by haunted creatures.
 When you discard Shion, exile her haunting target creature.
-Misfortune Scatter — At the beginning of each end step, put a -1/-1 counter on haunted creature. Then if that creature had 0 or less toughness, return Shion to her owner&apos;s hand.</text>
+Misfortune Scatter — At the beginning of each end step, put a -1/-1 counter on haunted creature, then if that creature had less than 1 toughness, return Shion to her owner&apos;s hand.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/95.png" num="115">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -2900,23 +2901,21 @@ Sacrifice this enchantment: Creatures you control get +1/+1 and gain lifelink un
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>MU01 Eirin Yagokoro</name>
-			<text>Flying
-Eirin can&apos;t be countered.
-Omoikane&apos;s Device — Eirin gets +1/+0 for each card in your hand.
-You have no maximum hand size.
-Whenever Eirin deals combat damage to a player, draw up to that many cards.</text>
-			<set rarity="mythic" picurl="https://sword-zone.github.io/sets/GEN-files/img/162.png" num="59">GEN</set>
+			<name>UU03 Akyuu Hieda</name>
+			<text>Haunt (When this creature dies, exile it haunting target creature.)
+When Akyuu enters, discard a card.
+Gumonji — Whenever you discard one or more cards, if Akyuu is on the battlefield or haunting a creature, if those cards aren&apos;t exiled, you may put one of those cards into your hand. Do this only once on each of your turns.</text>
+			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/162.png" num="70">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Elder Moonfolk</type>
+				<type>Creature — Human Advisor</type>
 				<maintype>Creature</maintype>
-				<manacost>4UU</manacost>
-				<cmc>6</cmc>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
-				<pt>1/6</pt>
+				<pt>0/2</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>

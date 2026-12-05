@@ -13,7 +13,7 @@
         "shape": "normal",
         "set": "GEN",
         "rotated": false,
-        "position": "162"
+        "position": "84"
     },
     {
         "card_name": "MB01 Yachie Kicchou",
@@ -453,7 +453,7 @@
         "shape": "normal",
         "set": "GEN",
         "rotated": false,
-        "position": "84"
+        "position": "162"
     },
     {
         "card_name": "UB03 Yoshika Miyako",
@@ -1208,7 +1208,7 @@
         "position": "6"
     },
     {
-        "card_name": "CU07 Dream Fracture",
+        "card_name": "CU07 Descent into Dreams",
         "number": 48,
         "shape": "normal",
         "set": "GEN",

@@ -1,4 +1,23 @@
-﻿VERSION 32 CHANGELOG
+﻿VERSION 33 CHANGELOG
+====================
+
+CU07 Descent into Dreams added.
+
+CU07 Dream Fracture removed.
+
+MU01 Eirin Yagokoro
+
+UB07 Shion Yorigami
+rules_text: Shion can't be blocked by haunted creatures.
+When you discard Shion, exile her haunting target creature.
+[i]Misfortune Scatter[/i] — At the beginning of each end step, put a -1/-1 counter on haunted creature. Then if that creature had 0 or less toughness, return Shion to her owner's hand. => Shion can't be blocked by haunted creatures.
+When you discard Shion, exile her haunting target creature.
+[i]Misfortune Scatter[/i] — At the beginning of each end step, put a -1/-1 counter on haunted creature, then if that creature had less than 1 toughness, return Shion to her owner's hand.
+
+UU03 Akyuu Hieda
+
+
+VERSION 32 CHANGELOG
 ====================
 
 

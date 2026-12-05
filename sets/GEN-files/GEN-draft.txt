@@ -171,7 +171,7 @@
 			}
 		},
 		{
-			"name": "CU07 Dream Fracture",
+			"name": "CU07 Descent into Dreams",
 			"rarity": "common",
 			"mana_cost": "{1}{U}{U}",
 			"type": "Instant",
@@ -841,11 +841,11 @@
 			}
 		},
 		{
-			"name": "UU03 Akyuu Hieda",
-			"rarity": "uncommon",
-			"mana_cost": "{2}{U}",
-			"type": "Creature — Human Advisor",
-			"collector_number": "70",
+			"name": "MU01 Eirin Yagokoro",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Creature — Elder Moonfolk",
+			"collector_number": "59",
 			"image_uris": {
 				"en": "https://sword-zone.github.io/sets/GEN-files/img/84.png"
 			}
@@ -1621,11 +1621,11 @@
 			}
 		},
 		{
-			"name": "MU01 Eirin Yagokoro",
-			"rarity": "mythic",
-			"mana_cost": "{4}{U}{U}",
-			"type": "Creature — Elder Moonfolk",
-			"collector_number": "59",
+			"name": "UU03 Akyuu Hieda",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Advisor",
+			"collector_number": "70",
 			"image_uris": {
 				"en": "https://sword-zone.github.io/sets/GEN-files/img/162.png"
 			}
@@ -3893,6 +3893,7 @@
 	]
 
 [rare(1)]
+	1 MU01 Eirin Yagokoro
 	2 RW01 Mayumi Joutouguu
 	2 RW02 Komachi Onozuka
 	2 RW03 Toyohime Watatsuki
@@ -3929,7 +3930,6 @@
 	2 RG07 Green Spiral
 	1 MW01 Eiki Shiki, Yamaxandu
 	1 MW02 Great Hakurei Barrier
-	1 MU01 Eirin Yagokoro
 	1 MU02 Futatsuiwa Clan's Curse
 	1 MB01 Yachie Kicchou
 	1 MB02 Perfect Possession
@@ -4034,7 +4034,6 @@
 	4 UW09 Haniwa Cavalry
 	4 UU02 Seiran
 	4 UU04 Merry Hearn and Renko Usami
-	4 UU03 Akyuu Hieda
 	4 UU06 Lyrica Prismriver
 	4 UU05 Rinnosuke Morichika
 	4 UU01 Hisoutensoku
@@ -4074,6 +4073,7 @@
 	4 UG09 Parade of One Hundred Demons
 	4 UG10 Three Strikes at Midnight
 	4 UG11 Illusionary Reliquiae
+	4 UU03 Akyuu Hieda
 	4 UA07 Lunar Udonge
 	4 UA03 Shinigami's Boat
 	4 UA05 Yamanba's Cleaver
@@ -4172,7 +4172,7 @@
 	8 CU04 Book-Reading Youkai
 	8 CU05 Hell Raven
 	8 CU06 Goliath Doll
-	8 CU07 Dream Fracture
+	8 CU07 Descent into Dreams
 	8 CU11 Magician's Grimoire
 	8 CU10 Spin the Cephalic Plate
 	8 CU15 Psychokinesis App
@@ -4284,7 +4284,7 @@
 	8 CU04 Book-Reading Youkai
 	8 CU05 Hell Raven
 	8 CU06 Goliath Doll
-	8 CU07 Dream Fracture
+	8 CU07 Descent into Dreams
 	8 CU11 Magician's Grimoire
 	8 CU10 Spin the Cephalic Plate
 	8 CU15 Psychokinesis App
@@ -4396,7 +4396,7 @@
 	12 CU04 Book-Reading Youkai
 	12 CU05 Hell Raven
 	12 CU06 Goliath Doll
-	12 CU07 Dream Fracture
+	12 CU07 Descent into Dreams
 	6 UU08 Avert Incident
 	12 CU11 Magician's Grimoire
 	12 CU10 Spin the Cephalic Plate
@@ -4463,7 +4463,7 @@
 	6 UW09 Haniwa Cavalry
 	6 UU02 Seiran
 	6 UU04 Merry Hearn and Renko Usami
-	6 UU03 Akyuu Hieda
+	1 MU01 Eirin Yagokoro
 	6 UU06 Lyrica Prismriver
 	6 UU05 Rinnosuke Morichika
 	6 UU01 Hisoutensoku
@@ -4541,7 +4541,7 @@
 	2 RG07 Green Spiral
 	1 MW01 Eiki Shiki, Yamaxandu
 	1 MW02 Great Hakurei Barrier
-	1 MU01 Eirin Yagokoro
+	6 UU03 Akyuu Hieda
 	1 MU02 Futatsuiwa Clan's Curse
 	1 MB01 Yachie Kicchou
 	1 MB02 Perfect Possession
@@ -4768,7 +4768,7 @@
 	6 CU04 Book-Reading Youkai
 	6 CU05 Hell Raven
 	6 CU06 Goliath Doll
-	6 CU07 Dream Fracture
+	6 CU07 Descent into Dreams
 	15 UU08 Avert Incident
 	6 CU11 Magician's Grimoire
 	6 CU10 Spin the Cephalic Plate
@@ -4835,7 +4835,7 @@
 	15 UW09 Haniwa Cavalry
 	15 UU02 Seiran
 	15 UU04 Merry Hearn and Renko Usami
-	15 UU03 Akyuu Hieda
+	4 MU01 Eirin Yagokoro
 	15 UU06 Lyrica Prismriver
 	15 UU05 Rinnosuke Morichika
 	15 UU01 Hisoutensoku
@@ -4913,7 +4913,7 @@
 	7 RG07 Green Spiral
 	4 MW01 Eiki Shiki, Yamaxandu
 	4 MW02 Great Hakurei Barrier
-	4 MU01 Eirin Yagokoro
+	15 UU03 Akyuu Hieda
 	4 MU02 Futatsuiwa Clan's Curse
 	4 MB01 Yachie Kicchou
 	4 MB02 Perfect Possession
