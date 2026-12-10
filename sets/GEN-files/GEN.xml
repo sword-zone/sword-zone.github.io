@@ -5,7 +5,7 @@
 			<name>GEN</name>
 			<longname>Gensokyo ~ Land of Fantasy</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-05</releasedate>
+			<releasedate>2026-12-10</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -29,7 +29,7 @@ When this creature is turned face up, it gets +2/+0 until end of turn.</text>
 		</card>
 		<card>
 			<name>CW02 Kedama</name>
-			<text>Whenever this creature attacks, target creature you control gets +1/+0 until end of turn. If that creature is colorless, it gets +1/+1 instead.</text>
+			<text>Whenever this creature attacks, target creature you control gets +2/+0 until end of turn. If that creature is colorless, it gets +2/+2 instead.</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/1.png" num="2">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -40,7 +40,7 @@ When this creature is turned face up, it gets +2/+0 until end of turn.</text>
 				<cmc>1</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>1/1</pt>
+				<pt>0/1</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -64,7 +64,7 @@ Whenever this creature or haunted creature attacks, surveil 1.</text>
 		</card>
 		<card>
 			<name>CW04 Nurikabe</name>
-			<text>Whenever this creature attacks, untap another target creature you control. That creature gains indestructible until end of turn.</text>
+			<text>Whenever this creature attacks, untap another target nonland permanent you control. If it was a creature, it gains indestructible until end of turn.</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/3.png" num="4">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -75,7 +75,7 @@ Whenever this creature or haunted creature attacks, surveil 1.</text>
 				<cmc>3</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
-				<pt>2/4</pt>
+				<pt>1/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -344,8 +344,7 @@ Counter target spell unless its controller pays {2}. If this spell&apos;s additi
 		</card>
 		<card>
 			<name>CU11 Magician&apos;s Grimoire</name>
-			<text>This artifact enters with a charge counter on it.
-Whenever you cast an instant, sorcery, or spell with spellcard, you may put a charge counter on target permanent.
+			<text>Whenever this artifact enters or you cast an instant, sorcery, or spell with spellcard, you may put a charge counter on target permanent.
 {T}, Remove a charge counter from a permanent you control: Surveil 1.</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/19.png" num="52">GEN</set>
 			<prop>
@@ -416,7 +415,7 @@ Haunted creature gets -2/-0.</text>
 		<card>
 			<name>CU13 Seed of Unknown Form</name>
 			<text>Enchant creature
-Enchanted permanent is a colorless Clue artifact with &quot;{2}, Sacrifice this artifact: Draw a card,&quot; and it loses all other card types and abilities.</text>
+Enchanted creature is a colorless Clue artifact with &quot;{2}, Sacrifice this artifact: Draw a card,&quot; and it loses all other card types and abilities.</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/23.png" num="54">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -576,7 +575,7 @@ Lunatic {3}{B} (If you&apos;ve discarded a card this turn, you may cast this car
 		<card>
 			<name>CB07 Umatsuki</name>
 			<text>Flash; haunt (When this creature dies, exile it haunting target creature.)
-At the beginning of your upkeep, if this creature is haunting a creature, you gain 2 life and the haunted creature&apos;s controller loses 2 life.
+At the beginning of your upkeep, haunted creature&apos;s controller loses 2 life and you gain 2 life.
 Swampcycling {2} ({2}, Discard this card: Search your library for a Swamp card, reveal it, put it into your hand, then shuffle.)</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/32.png" num="89">GEN</set>
 			<prop>
@@ -1282,7 +1281,7 @@ Untap target creature. It gets +1/+1 until end of turn and remove all -1/-1 coun
 		<card>
 			<name>UW02 Eika Ebisu</name>
 			<text>Whenever a colorless nonland permanent enters under your control, surveil 1.
-Children&apos;s Limbo — When Eika dies, return another nonland permanent card with mana value 3 or less to the battlefield from your graveyard if you control three or more colorless nonland permanents.</text>
+Children&apos;s Limbo — When Eika dies, return another target creature card in your graveyard to the battlefield if its mana value is equal to or less than the number of colorless nonland permanents you control.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/72.png" num="28">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1318,8 +1317,8 @@ Haunted creature has lifelink.</text>
 		</card>
 		<card>
 			<name>UW04 Hong Meiling</name>
-			<text>Defender
-Whenever an opponent attacks with more than one creature, creatures that player controls may be blocked as if they had no abilities until end of turn.</text>
+			<text>Defender, reach
+{1}{W}: Exile Meiling, then manifest her under her owner&apos;s control. Activate only as a sorcery. (To manifest a card, put it onto the battlefield face down as a 2/2 creature. Turn it face up any time for its mana cost if it&apos;s a creature card.)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/74.png" num="30">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1336,7 +1335,7 @@ Whenever an opponent attacks with more than one creature, creatures that player 
 		</card>
 		<card>
 			<name>UW06 Aunn Komano</name>
-			<text>Komainu Spin — When you cast Aunn, create a copy of her.
+			<text>Komainu Spin — When Aunn enters, if she isn&apos;t a token, make a copy of her.
 Aunn can&apos;t block alone.
 Whenever Aunn blocks a creature with another creature in the same combat, she gets +1/+1 until end of turn.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/75.png" num="32">GEN</set>
@@ -1464,7 +1463,7 @@ Whenever this creature attacks, tap target creature.</text>
 		<card>
 			<name>UU02 Seiran</name>
 			<text>When Seiran enters, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
-Lunatic Dream Shot — Whenever you sacrifice an artifact, untap target nonland permanent you control.</text>
+Lunatic Dream Shot — Clues you control have &quot;{T}: Add {C}. Spend this mana only to cast spells from anywhere other than your hand.&quot;</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/82.png" num="69">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1560,7 +1559,7 @@ The Name and Purpose of Tools — Artifact spells cost {1} less to cast. Activat
 		<card>
 			<name>UU01 Hisoutensoku</name>
 			<text>Flying
-Whenever a token enters under your control, this Vehicle becomes an artifact creature until end of turn.
+The first time an artifact enters under your control each turn, this Vehicle becomes an artifact creature until end of turn.
 Whenever this Vehicle deals combat damage to a player, target player mills that many cards.
 If you control three or more artifacts, this Vehicle is an artifact creature.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/87.png" num="68">GEN</set>
@@ -2207,7 +2206,7 @@ Karabitsu Upheaval — When Ubame enters, you may sacrifice a colorless permanen
 		<card>
 			<name>UG09 Parade of One Hundred Demons</name>
 			<text>This enchantment costs {1} less to cast for each permanent card in your graveyard.
-Create an X/X red and green Ogre creature token, where X is the highest power among creatures you control and creature cards in your graveyard.
+When this enchantment enters, create an X/X red and green Ogre creature token, where X is the highest power among creatures you control and creature cards in your graveyard.
 Token creatures you control have trample.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/123.png" num="199">GEN</set>
 			<prop>
@@ -2330,15 +2329,16 @@ When Toyohime leaves the battlefield, the exiled card&apos;s owner may cast that
 		</card>
 		<card>
 			<name>RW05 Song of Falling Stars</name>
-			<text>This spell costs {2} less for each colorless nonland permanent you control.
-Return target nonland permanent card from your graveyard to the battlefield tapped with mana value X or less.</text>
+			<text>Exile up to X nonland cards with mana value X or less from your graveyard.
+Haunt
+Whenever haunted creature becomes untapped, you may cast a card exiled with this spell without paying its mana cost.</text>
 			<set rarity="rare" picurl="https://sword-zone.github.io/sets/GEN-files/img/130.png" num="24">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>XXW</manacost>
+				<manacost>XW</manacost>
 				<cmc>1</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
@@ -3128,7 +3128,7 @@ Crew 3</text>
 		<card>
 			<name>UA07 Lunar Udonge</name>
 			<text>{T}: Add one mana of any color.
-{T}: Add two mana in any combination of colors to your mana pool. This mana can&apos;t be spent to cast a spell from your hand, unless that spell has flash.</text>
+{T}: Add two mana in any combination of colors to your mana pool. This mana can&apos;t be spent to cast a spell from your hand, unless that spell has spellcard.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/175.png" num="351">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -3142,7 +3142,7 @@ Crew 3</text>
 		</card>
 		<card>
 			<name>UA03 Shinigami&apos;s Boat</name>
-			<text>Whenever this Vehicle attacks, tap target creature.
+			<text>Whenever this Vehicle attacks, you may tap target creature.
 Crew 1</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/176.png" num="347">GEN</set>
 			<prop>
@@ -3175,8 +3175,7 @@ Equip {4}</text>
 		</card>
 		<card>
 			<name>UA06 Substitute Jizo</name>
-			<text>This artifact enters with a charge counter on it.
-At the beginning of your upkeep, put a charge counter on target permanent.
+			<text>When this artifact enters and at the beginning of your upkeep, put a charge counter on target permanent.
 {3}, {T}, Sacrifice this artifact: For each charge counter on this artifact, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/178.png" num="350">GEN</set>
 			<prop>
@@ -3193,7 +3192,7 @@ At the beginning of your upkeep, put a charge counter on target permanent.
 			<name>UA04 Palanquin Ship</name>
 			<text>Flying, vigilance
 The first time you crew this Vehicle each turn, untap up to one creature that crewed it.
-Crew 4</text>
+Crew 3</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/179.png" num="348">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -4174,7 +4173,7 @@ Yin Yang Divine Orbs — {1}, {T}, Sacrifice any number of artifacts: Create a c
 				<cmc>3</cmc>
 				<colors>UG</colors>
 				<coloridentity>UG</coloridentity>
-				<pt>3/3</pt>
+				<pt>3/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -4312,33 +4311,34 @@ Mysterium — You can&apos;t lose the game and opponents can&apos;t win the game
 		<card>
 			<name>RZ41 Chimata Tenkyuu</name>
 			<text>Flying, haste
-Rainbow Ring of People — When Chimata enters, choose another target non-Aura permanent you control and target nonland non-Aura permanent an opponent controls. If those permanents are within 1 mana value of each other, exchange control of them.</text>
+Rainbow Ring of People — When Chimata enters, if you control fewer creatures than an opponent, manifest cards from the top of your library equal to the difference.</text>
 			<set rarity="rare" picurl="https://sword-zone.github.io/sets/GEN-files/img/242.png" num="267">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Creature — Spirit</type>
 				<maintype>Creature</maintype>
-				<manacost>1RGW</manacost>
-				<cmc>4</cmc>
+				<manacost>2RGW</manacost>
+				<cmc>5</cmc>
 				<colors>WRG</colors>
 				<coloridentity>WRG</coloridentity>
-				<pt>3/4</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>RZ42 Ultramarine Orb Elixir</name>
-			<text>When this enchantment enters, it becomes an Aura with enchant creature. Manifest a card from your hand and attach this enchantment to it.
-Enchanted creature is indestructible and may be turned face up for {5} less.</text>
+			<text>When this enchantment enters, it becomes an Aura with enchant creature. Manifest the top card of your library and attach this enchantment to it.
+Enchanted creature has indestructible.
+Turn enchanted creature face up: Return this enchantment to your hand. (Instants and sorceries can&apos;t be turned face up.)</text>
 			<set rarity="rare" picurl="https://sword-zone.github.io/sets/GEN-files/img/243.png" num="268">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Enchantment</type>
 				<maintype>Enchantment</maintype>
-				<manacost>2RGW</manacost>
-				<cmc>5</cmc>
+				<manacost>1RGW</manacost>
+				<cmc>4</cmc>
 				<colors>WRG</colors>
 				<coloridentity>WRG</coloridentity>
 			</prop>
@@ -4521,7 +4521,7 @@ Radiant Treasure Gun deals damage to target creature or planeswalker equal to th
 		<card>
 			<name>UR13 Hakurei Yin Yang Orbs</name>
 			<text>When this artifact enters, surveil 1. Target creature gets +2/+1 until end of turn.
-Sacrifice this artifact: Discard a card, then draw a card.
+{T}, Sacrifice this artifact: Discard a card, then draw a card.
 Lunatic {3}{R} (If you&apos;ve discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains &quot;if this card would be sent to the graveyard, put it onto the bottom of its owner&apos;s library instead.&quot;)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/254.png" num="162">GEN</set>
 			<prop>
@@ -5326,7 +5326,7 @@ Surveil X. For each land card put into your graveyard this way, return it to the
 			<text>Choose one —
 • Counter target spell, activated ability, or triggered ability unless its owner pays {2}.
 • Target creature gets +2/+2 and gains vigilance until end of turn. Untap it.
-• Create a copy of target token.</text>
+• Create a copy of target permanent with mana value 1 or less.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/299.png" num="322">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -5509,8 +5509,7 @@ Whenever you attack, up to two target creatures get +1/+0 until end of turn.
 		<card>
 			<name>CZ02 Lake-Dwelling Monster</name>
 			<text>Urban Legend — You may pay {2}{U} instead of paying this card&apos;s mana cost. If you do, when it enters it isn&apos;t a creature.
-Vigilance
-{T}: Untap another target creature.
+Whenever you attack, untap up to two target nonland permanents.
 {4}: This enchantment becomes an enchantment creature. (This effect doesn&apos;t end.)</text>
 			<set rarity="common" picurl="https://sword-zone.github.io/sets/GEN-files/img/309.png" num="207">GEN</set>
 			<prop>
@@ -5522,7 +5521,7 @@ Vigilance
 				<cmc>5</cmc>
 				<colors>WUG</colors>
 				<coloridentity>WUG</coloridentity>
-				<pt>4/4</pt>
+				<pt>4/5</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -6069,18 +6068,18 @@ Lunatic—Pay 2 life.</text>
 		</card>
 		<card>
 			<name>UA01 Streaming Doll</name>
-			<text>Vigilance; spellcard (This card has flash if another spell is on the stack.)
-When you cast this spell, if it had flash, this creature enters with a charge counter on it.
-{T}: Put a charge counter on this creature, then target player mills cards equal to charge counters on it.</text>
+			<text>Unseal 2 (This creature enters with two -1/-1 counters on it. Whenever it deals combat damage, remove up to that many counters from it.)
+Saga spells you cast cost {1} less to cast.
+Whenever you sacrifice an enchantment, you may remove a counter from any number of permanents you control.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/340.png" num="345">GEN</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Artifact Creature — Toy</type>
+				<type>Artifact Creature — Toy Illusion</type>
 				<maintype>Creature</maintype>
 				<manacost>3</manacost>
 				<cmc>3</cmc>
-				<pt>2/3</pt>
+				<pt>4/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
@@ -6913,8 +6912,8 @@ III — Colorless creatures you control get +1/+1 and gain flying until end of t
 		</card>
 		<card>
 			<name>UA08 Silver Skyway</name>
-			<text>The first time this Vehicle is crewed by a colorless creature on your turn, this Vehicle gets +1/+0 and gains first strike until end of turn. Then, you may turn that creature face up if it&apos;s face down. (If it&apos;s an instant or sorcery card, it can&apos;t turn face up.)
-Crew 1</text>
+			<text>The first time this Vehicle is crewed by a colorless creature on your turn, this Vehicle gets +1/+0 and gains first strike until end of turn. Then turn that creature face up if it&apos;s face down. (If it&apos;s an instant or sorcery card, it can&apos;t turn face up.)
+Crew 2</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/409.png" num="352">GEN</set>
 			<prop>
 				<layout>normal</layout>

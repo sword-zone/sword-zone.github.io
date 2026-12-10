@@ -1303,7 +1303,7 @@
 		{
 			"name": "RW05 Song of Falling Stars",
 			"rarity": "rare",
-			"mana_cost": "{X}{X}{W}",
+			"mana_cost": "{X}{W}",
 			"type": "Instant",
 			"collector_number": "24",
 			"image_uris": {
@@ -2423,7 +2423,7 @@
 		{
 			"name": "RZ41 Chimata Tenkyuu",
 			"rarity": "rare",
-			"mana_cost": "{1}{R}{G}{W}",
+			"mana_cost": "{2}{R}{G}{W}",
 			"type": "Creature — Spirit",
 			"collector_number": "267",
 			"image_uris": {
@@ -2433,7 +2433,7 @@
 		{
 			"name": "RZ42 Ultramarine Orb Elixir",
 			"rarity": "rare",
-			"mana_cost": "{2}{R}{G}{W}",
+			"mana_cost": "{1}{R}{G}{W}",
 			"type": "Enchantment",
 			"collector_number": "268",
 			"image_uris": {
@@ -3404,7 +3404,7 @@
 			"name": "UA01 Streaming Doll",
 			"rarity": "uncommon",
 			"mana_cost": "{3}",
-			"type": "Artifact Creature — Toy",
+			"type": "Artifact Creature — Toy Illusion",
 			"collector_number": "345",
 			"image_uris": {
 				"en": "https://sword-zone.github.io/sets/GEN-files/img/340.png"
