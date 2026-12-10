@@ -6861,7 +6861,7 @@
             "number": 238,
             "color_identity": "UB",
             "cost": "{3}{U}{B}",
-            "rules_text": "[i]New World Order \u2014[/i] Whenever you cast a permanent spell, if it's a creature or if it has a {T} symbol in its text box, create a copy of it, except it's an Illusion in addition to its other card types and gains \u201cwhenever this permanent becomes tapped, sacrifice it at the beginning of the next end step.\u201d",
+            "rules_text": "[i]New World Order \u2014[/i] Whenever you cast a permanent spell, create a copy of it, except it's a 1/1 Illusion creature in addition to its other card types and gains \u201cwhenever this creature becomes tapped, sacrifice it at the beginning of the next end step.\u201d",
             "flavor_text": "[i][/i]",
             "pt": "3/3",
             "special_text": "",

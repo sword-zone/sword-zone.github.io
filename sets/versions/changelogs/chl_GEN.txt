@@ -1,4 +1,13 @@
-﻿VERSION 34 CHANGELOG
+﻿VERSION 35 CHANGELOG
+====================
+
+
+
+RZ12 Nina Watari
+rules_text: [i]New World Order —[/i] Whenever you cast a permanent spell, if it's a creature or if it has a {T} symbol in its text box, create a copy of it, except it's an Illusion in addition to its other card types and gains “whenever this permanent becomes tapped, sacrifice it at the beginning of the next end step.” => [i]New World Order —[/i] Whenever you cast a permanent spell, create a copy of it, except it's a 1/1 Illusion creature in addition to its other card types and gains “whenever this creature becomes tapped, sacrifice it at the beginning of the next end step.”
+
+
+VERSION 34 CHANGELOG
 ====================
 
 

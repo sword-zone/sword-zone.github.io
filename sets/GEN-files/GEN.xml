@@ -5813,7 +5813,7 @@ Tap all untapped creatures. For each creature you control tapped this way, gain 
 		</card>
 		<card>
 			<name>RZ12 Nina Watari</name>
-			<text>New World Order — Whenever you cast a permanent spell, if it&apos;s a creature or if it has a {T} symbol in its text box, create a copy of it, except it&apos;s an Illusion in addition to its other card types and gains &quot;whenever this permanent becomes tapped, sacrifice it at the beginning of the next end step.&quot;</text>
+			<text>New World Order — Whenever you cast a permanent spell, create a copy of it, except it&apos;s a 1/1 Illusion creature in addition to its other card types and gains &quot;whenever this creature becomes tapped, sacrifice it at the beginning of the next end step.&quot;</text>
 			<set rarity="rare" picurl="https://sword-zone.github.io/sets/GEN-files/img/326.png" num="238">GEN</set>
 			<prop>
 				<layout>normal</layout>
