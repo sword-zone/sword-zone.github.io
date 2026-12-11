@@ -703,7 +703,7 @@
 		{
 			"name": "UG12 Twin Typhoons",
 			"rarity": "uncommon",
-			"mana_cost": "{G}",
+			"mana_cost": "{1}{G}",
 			"type": "Instant",
 			"collector_number": "202",
 			"image_uris": {
@@ -1253,7 +1253,7 @@
 		{
 			"name": "UG11 Illusionary Reliquiae",
 			"rarity": "uncommon",
-			"mana_cost": "{2}{G}",
+			"mana_cost": "{G}",
 			"type": "Enchantment — Aura",
 			"collector_number": "201",
 			"image_uris": {

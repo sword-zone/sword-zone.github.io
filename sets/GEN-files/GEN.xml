@@ -5,7 +5,7 @@
 			<name>GEN</name>
 			<longname>Gensokyo ~ Land of Fantasy</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-10</releasedate>
+			<releasedate>2026-12-11</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -926,7 +926,7 @@ If this spell has flash, artifacts you control gain &quot;When this artifact die
 		<card>
 			<name>UR07 Stardust Reverie</name>
 			<text>Stardust Reverie deals 2 damage to each creature.
-Lunatic {5}{R} (If you&apos;ve discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains &quot;if this card would be sent to the graveyard, put it onto the bottom of its owner&apos;s library instead.&quot;)</text>
+Lunatic {5}{R}{R} (If you&apos;ve discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains &quot;if this card would be sent to the graveyard, put it onto the bottom of its owner&apos;s library instead.&quot;)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/52.png" num="156">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -1254,8 +1254,8 @@ Untap target creature. It gets +1/+1 until end of turn and remove all -1/-1 coun
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>G</manacost>
-				<cmc>1</cmc>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -1811,7 +1811,9 @@ Whenever you remove one or more counters from a permanent you control, each oppo
 		</card>
 		<card>
 			<name>UB09 Fox Winder</name>
-			<text>If you cast this spell during your main phase, target player discards a card. Otherwise, target player draws a card and loses 1 life.
+			<text>Choose one —
+• Target player discards a card.
+• Target player draws a card and loses 1 life.
 Lunatic {B} (If you&apos;ve discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains &quot;if this card would be sent to the graveyard, put it onto the bottom of its owner&apos;s library instead.&quot;)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/101.png" num="117">GEN</set>
 			<prop>
@@ -2248,8 +2250,8 @@ When this Aura enters the graveyard from anywhere, you may pay {2}{G}. If you do
 				<side>front</side>
 				<type>Enchantment — Aura</type>
 				<maintype>Enchantment</maintype>
-				<manacost>2G</manacost>
-				<cmc>3</cmc>
+				<manacost>G</manacost>
+				<cmc>1</cmc>
 				<colors>G</colors>
 				<coloridentity>G</coloridentity>
 			</prop>
@@ -3525,7 +3527,7 @@ Lunatic {U}{B}{R}</text>
 		<card>
 			<name>MZ10 Hecatia Lapislazuli</name>
 			<text>First strike, unseal, ward {3}
-When Hecatia enters, if she&apos;s not a token, she enters with two charge counters on her.
+When Hecatia enters, if she isn&apos;t a token, she enters with two charge counters on her.
 Trinitarian Rhapsody — Whenever you remove a counter from Hecatia, create a copy of her.</text>
 			<set rarity="mythic" picurl="https://sword-zone.github.io/sets/GEN-files/img/198.png" num="220">GEN</set>
 			<prop>
@@ -4624,8 +4626,7 @@ Whenever an artifact creature you control deals combat damage to an opponent, dr
 		<card>
 			<name>UU15 Dragon God Statue</name>
 			<text>When this artifact enters, return target creature to its owner&apos;s hand.
-At the beginning of your upkeep, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)
-{T}, Sacrifice this artifact: Activated abilities of artifacts you control cost {2} less to activate until end of turn.</text>
+At the beginning of your upkeep, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/260.png" num="82">GEN</set>
 			<prop>
 				<layout>normal</layout>
@@ -5469,9 +5470,9 @@ Whenever one or more cards leave your graveyard, you may remove a counter from a
 		</card>
 		<card>
 			<name>UZ49 Chimi Houjuu</name>
-			<text>Qi of an Unruly Swamp — Chimi gets +1/+1 as long as you control a swamp.
-Qi of a Savage Mountain — Chimi has menace and haste as long as you control a mountain.
-Qi of a Restless Forest — Chimi gets +1/+1 as long as you control a forest.</text>
+			<text>Qi of an Unruly Swamp — Chimi gets +1/+1 as long as you control a Swamp.
+Qi of a Savage Mountain — Chimi has menace and haste as long as you control a Mountain.
+Qi of a Restless Forest — Chimi gets +1/+1 as long as you control a Forest.</text>
 			<set rarity="uncommon" picurl="https://sword-zone.github.io/sets/GEN-files/img/307.png" num="330">GEN</set>
 			<prop>
 				<layout>normal</layout>

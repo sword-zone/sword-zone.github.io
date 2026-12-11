@@ -1,4 +1,48 @@
-﻿VERSION 35 CHANGELOG
+﻿VERSION 36 CHANGELOG
+====================
+
+
+
+UR07 Stardust Reverie
+rules_text: Stardust Reverie deals 2 damage to each creature.
+Lunatic {5}{R} [i](If you've discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains “if this card would be sent to the graveyard, put it onto the bottom of its owner's library instead.”)[/i] => Stardust Reverie deals 2 damage to each creature.
+Lunatic {5}{R}{R} [i](If you've discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains “if this card would be sent to the graveyard, put it onto the bottom of its owner's library instead.”)[/i]
+
+UG12 Twin Typhoons
+cost: {G} => {1}{G}
+
+UB09 Fox Winder
+rules_text: If you cast this spell during your main phase, target player discards a card. Otherwise, target player draws a card and loses 1 life.
+Lunatic {B} [i](If you've discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains “if this card would be sent to the graveyard, put it onto the bottom of its owner's library instead.”)[/i] => Choose one —
+• Target player discards a card.
+• Target player draws a card and loses 1 life.
+Lunatic {B} [i](If you've discarded a card this turn, you may cast this card from your graveyard for its lunatic cost. It gains “if this card would be sent to the graveyard, put it onto the bottom of its owner's library instead.”)[/i]
+
+UG11 Illusionary Reliquiae
+cost: {2}{G} => {G}
+
+MZ10 Hecatia Lapislazuli
+rules_text: First strike, unseal, ward {3}
+When Hecatia enters, if she's not a token, she enters with two charge counters on her.
+[i]Trinitarian Rhapsody[/i] — Whenever you remove a counter from Hecatia, create a copy of her. => First strike, unseal, ward {3}
+When Hecatia enters, if she isn't a token, she enters with two charge counters on her.
+[i]Trinitarian Rhapsody[/i] — Whenever you remove a counter from Hecatia, create a copy of her.
+
+UU15 Dragon God Statue
+rules_text: When this artifact enters, return target creature to its owner's hand.
+At the beginning of your upkeep, investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i]
+{T}, Sacrifice this artifact: Activated abilities of artifacts you control cost {2} less to activate until end of turn. => When this artifact enters, return target creature to its owner's hand.
+At the beginning of your upkeep, investigate. [i](Create a Clue token. It's an artifact with “{2}, Sacrifice this token: Draw a card.”)[/i]
+
+UZ49 Chimi Houjuu
+rules_text: [i]Qi of an Unruly Swamp[/i] — Chimi gets +1/+1 as long as you control a swamp.
+[i]Qi of a Savage Mountain[/i] — Chimi has menace and haste as long as you control a mountain.
+[i]Qi of a Restless Forest[/i] — Chimi gets +1/+1 as long as you control a forest. => Qi of an Unruly Swamp — Chimi gets +1/+1 as long as you control a Swamp.
+[i]Qi of a Savage Mountain[/i] — Chimi has menace and haste as long as you control a Mountain.
+[i]Qi of a Restless Forest[/i] — Chimi gets +1/+1 as long as you control a Forest.
+
+
+VERSION 35 CHANGELOG
 ====================
 
 
